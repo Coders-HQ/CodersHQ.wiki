@@ -1,5 +1,5 @@
 Welcome to the CodersHQ wiki!
 
-We have multiple pages and these are:
+We have multiple pages:
 
-* Features
+* [Features](Features)
