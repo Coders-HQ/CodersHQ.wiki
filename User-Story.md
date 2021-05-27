@@ -1,0 +1,1 @@
+Detail the user's journey throught CHQ
