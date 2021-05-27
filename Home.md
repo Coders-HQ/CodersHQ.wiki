@@ -2,4 +2,4 @@ Welcome to the CodersHQ wiki!
 
 We have multiple pages:
 
-* [Features](Features)
+* [Features](https://github.com/Coders-HQ/CodersHQ/wiki/Features)
