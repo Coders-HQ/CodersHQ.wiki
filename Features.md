@@ -23,7 +23,7 @@ Hackathons are defined as a method for users to join an event where a specific c
 
 ### Challenges
 
-Similar to hackathons, however, there would be no time limit. This feature is more like a board with multiple challenges and a user could select one and attempt to complete it. Upon completion the user could then upload his work for the admins/companies to review
+Challenges are similar to hackathons, however, there would be no time limit. This feature is more like a board with multiple challenges and a user could select one and attempt to complete it. Upon completion the user could then upload his code which should automatically be tested with the results instantly displayed.
 
 ### Blogging Feature
 
