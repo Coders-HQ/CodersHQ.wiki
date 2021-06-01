@@ -44,6 +44,18 @@ The landing page should be a single page with basic information on the website a
 
 The website should be built similar to a dashboard where the users have the ability to navigate to any section on the website and view new messages as a notification. The design should be intuitive and based on modern aesthetics
 
+#### What is in the dashboard
+
+These are the items that need to be part of the dashboard
+
+* score
+* basic info (maybe a card)
+* number of live hackathons
+* number of completed challenges
+* news
+* Upcoming events
+* Interactions with user’s blog posts/comments 
+
 ### Email System
 
 The email should be integrated with django and an email should be sent when a user joins (this currently works using mailhog as a test bed). Admins should also have an easy way to send emails to multiple users or a single user.
