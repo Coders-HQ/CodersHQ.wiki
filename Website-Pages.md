@@ -1,5 +1,7 @@
 We need to design and create multiple pages. These are listed in the following table according to the priority. Priority is higher for pages that need to be completed sooner.
 
+## Priority
+
 | Page                 | Priority | Description                                                                                                                                   |
 |----------------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------|
 | Landing Page         | 1        | Page to show what coders HQ is about and basic information on how to join. There should be links to the source code and to the documentation. |
@@ -17,3 +19,18 @@ We need to design and create multiple pages. These are listed in the following t
 | Chat?                | 3        | chat might be part of every page                                                                                                              |
 | Company dashboard    | 3        | page for companies to come up with hackathons                                                                                                 |
 | Documentation        | 3        | How to contribute and add to CHQ                                                                                                              |
+
+## Content
+
+### Landing page
+
+The landing page should have the following items
+
+* Navigation bar
+  * sign in and sign up button
+  * link to
+    * docs
+    * Github source code
+    * how to contribute
+* join button or email
+* general information
