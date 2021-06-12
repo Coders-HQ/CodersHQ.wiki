@@ -34,3 +34,13 @@ The landing page should have the following items
     * how to contribute
 * join button or email
 * general information
+
+### Profile page
+
+The following items should be in the profile page:
+
+* GitHub score
+* generic personal information
+* hackathon joined/completed
+* challenges joined/completed
+* news preference
