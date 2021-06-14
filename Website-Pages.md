@@ -44,3 +44,14 @@ The following items should be in the profile page:
 * hackathon joined/completed
 * challenges joined/completed
 * news preference
+
+### Dashboard
+
+The following items should be in the dashboard page:
+
+- github score (number)
+- github history (chart)
+- challenges (model)
+- hackathon (model)
+- news (simple model)
+- Skillset (progress bar, number)
