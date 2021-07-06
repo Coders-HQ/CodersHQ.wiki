@@ -17,13 +17,26 @@ There should be a basic scoring system where a user is scored continuously based
 * Challenge engagement and completion (more details in the challenge section)
 * General activity with other users (social score)
 
-### Hackathons
-
-Hackathons are defined as a method for users to join an event where a specific challenge is set with a time limit. Then users can attempt to solve the challenge and upload their work for the admins/companies to select the winners. A good comparison to this is kaggle.
-
 ### Challenges
 
-Challenges are similar to hackathons, however, there would be no time limit. This feature is more like a board with multiple challenges and a user could select one and attempt to complete it. Upon completion the user could then upload his code which should automatically be tested with the results instantly displayed.
+Challenges are defined as a method for users to join an event where a specific problem is set by an entity with a time limit. Then users can attempt to solve the problem and upload their work for the admins/companies to select the winners.
+
+Challenges can also be broken down into smaller parts, called sprints, each of which comes with its own time limit.
+
+Challenges should have the following features:
+- Optional multiple sprints each sprint can be more specific
+- Can join with a team or as a single user
+- Companies should have a lot of freedom when creating challenges
+- companies should be able to do the following:
+	- add logo
+	- choose number of sprints
+	- allocate prize
+	- give/ recommend cloud provider computational power
+- If a cloud provider is chosen then time must be allocated for the users to get used 
+
+### Hackathons
+
+Hackathons are similar to challenges, however, they will have a much smaller time-frame. 
 
 ### Blogging Feature
 
